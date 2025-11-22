@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aquarium Kecil dengan Ikan</title>
+    <style>
+        /* Gaya untuk aquarium */
+        .aquarium {
+            width: 400px;
+            height: 200px;
+            background-color: lightblue; /* Warna air */
+            border: 2px solid #333;
+            position: relative;
+            overflow: hidden; /* Agar ikan tidak keluar */
+            margin: 50px auto;
+        }
+
+        /* Gaya untuk ikan */
+        .ikan {
+            font-size: 30px; /* Ukuran emoji ikan */
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            animation: berenang 4s linear infinite; /* Animasi berenang */
+        }
+
+        /* Animasi berenang: ikan bergerak dari kiri ke kanan */
+        @keyframes berenang {
+            0% { left: -50px; } /* Mulai dari luar kiri */
+            100% { left: 400px; } /* Sampai ke luar kanan */
+        }
+    </style>
+</head>
+<body>
+    <h1>Aquarium Kecil Sederhana</h1>
+    <div class="aquarium">
+        <div class="ikan">🐟</div> <!-- Ikan emoji yang berenang -->
+    </div>
+</body>
+</html>
